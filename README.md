@@ -7,15 +7,15 @@ Hello, my name is **Wesley Charlton**. I am a current 3rd-year Computer Science 
 
 ## My Specialities and Learning Outcome(s)
 
-**Game Design**, **Software Engineering**, and **Systems Design**.
+**Game Design**, **Sustainability in Technology**, and **Software Engineering**.
 
-My specialties, coupled with my capacity for learning *(backed by by many academic awards and achievements).* Viewing mistakes as learning & growth opportunities is how I've come thus far.
+My specialties and my large capacity for learning *(backed by by many academic awards and achievements).* Viewing mistakes as learning & growth opportunities is how I've come thus far.
     
-- 🌱 I’m currently learning about **Brain Computer Interfaces (BCIs)** and **Python Integration**.
+- 🌱 I’m currently learning about **"Green AI" and Privacy-based Machine Learning** and **Sustainable Tech Practices**.
 
-- 👨‍💻 All of my projects are available here on my GitHub, or my portfolio (coming soon).
+- 👨‍💻 All of my projects are available here on my GitHub, or my portfolio _(coming soon)_.
 
-- 💬 Ask me about **Concept Design**, **Code Debugging**, or if you would rather talk about something **non-tech related:** ask about my Fantasy Sci-Fi Novel in the works!
+- 💬 Ask me about **Concept Design**, **Sustainable Technology**, or if you would rather talk about something **non-tech related:** ask about my Fantasy Sci-Fi Novel in the works!
 
 <h3 align="left">Connect with Wesley:</h3>
     <h4 align="left"> My Personal Email: santa-kudos-cake@duck.com</h4>
