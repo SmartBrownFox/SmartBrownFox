@@ -7,11 +7,11 @@ Hello, my name is **Wesley Charlton**. I am a current 3rd-year Computer Science 
 
 ## My Specialities and Learning Outcome(s)
 
-**Game Design**, **Sustainability in Technology**, and **Software Engineering**.
+**Game Design**, **Sustainability in AI & AI Infrastructure**, and **Software Engineering**.
 
 My specialties and my large capacity for learning *(backed by by many academic awards and achievements).* Viewing mistakes as learning & growth opportunities is how I've come thus far.
     
-- 🌱 I’m currently learning about **"Green AI," "Privacy-based Machine Learning,**" and "**Sustainable Tech Practices**".
+- 🌱 I’m currently learning about **"Computational Neuroscience Models,**" and "**Computerized Neural AI Networks**".
 
 - 👨‍💻 All of my projects are available here on my GitHub, or my portfolio _(coming soon)_.
 
