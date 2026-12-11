@@ -1,7 +1,7 @@
 # Wesley's Launch Pad
-> "Programming is to write characters that matter. Programers make stories that think." - Wesley Charlton, 2026.
+> "Programming is where I write characters that matter. Computers are where I experience that magic." - Wesley Charlton, 2026.
 
-Hello, my name is **Wesley Charlton**. I am a current 3rd-year Computer Science Major; Neuroscience Minor, at Bowling Green State University (BGSU).
+Hello, my name is **Wesley Charlton**. I am a 3rd-year Computer Science Major; Neuroscience Minor, at Bowling Green State University (BGSU).
 
 
 
@@ -9,13 +9,13 @@ Hello, my name is **Wesley Charlton**. I am a current 3rd-year Computer Science 
 
 **Game Design**, **Sustainability in AI & AI Infrastructure**, and **Software Engineering**.
 
-My specialties and my large capacity for learning *(backed by by many academic awards and achievements).* Viewing mistakes as learning & growth opportunities is how I've come thus far.
+My specialties *(backed by by many academic awards and achievements).* 
     
-- 🌱 I’m currently learning about **"Computational Neuroscience Models,**" and "**Computerized Neural AI Networks**".
+- 🌱 Learning about **"Computational Neuroscience Models,**" and "**Computerized Neural AI Networks**".
 
 - 👨‍💻 All of my projects are available here on my GitHub, or my portfolio _(coming soon)_.
 
-- 💬 Ask me about **Concept Design**, **Sustainable Technology**, or if you would rather talk about something **non-tech related:** ask about my Fantasy Sci-Fi Novel in the works!
+- 💬 Ask me about **Concept Design**, **Sustainable Technology**, or, **non-tech related:** ask about my Fantasy Sci-Fi Novel in the works!
 
 <h3 align="left">Connect with Wesley:</h3>
     <h4 align="left"> My Personal Email: santa-kudos-cake@duck.com</h4>
