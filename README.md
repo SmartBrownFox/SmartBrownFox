@@ -7,7 +7,7 @@ Hello, my name is **Wesley Charlton**. I am a 3rd-year Computer Science Major; N
 
 ## My Specialities and Learning Outcome(s)
 
-**Game Design**, **Sustainability in AI & AI Infrastructure**, and **Software Engineering**.
+**Data Analysis**, **Sustainability in AI & AI Infrastructure**, and **Software Engineering**.
 
 My specialties *(backed by by many academic awards and achievements).* 
     
